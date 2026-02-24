@@ -1,0 +1,2 @@
+# HomeassistantMqtt
+连接到homeassistant的mqtt协议
